@@ -26,3 +26,9 @@ def file_exists(filepath):
 def new_function_16():
     """New function added in update 16."""
     return 16
+
+
+# Update 19
+def new_function_19():
+    """New function added in update 19."""
+    return 19
