@@ -1,0 +1,3 @@
+"""
+PerformanceProfiler package.
+"""
